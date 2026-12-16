@@ -1,0 +1,53 @@
+<h1>Teste home</h1>
+
+<!-- Link tradicional HTML (recarrega a página inteira) -->
+<a href="/footer">Ir para o foter</a>
+<br>
+
+<!-- Event Binding ( ): Escuta o evento de clique na tela e executa a função alerta() no TS -->
+<button (click)="alerta()">Clique aqui</button>
+<br>
+
+<!-- Event Binding ( ): Escuta o evento de clique e chama a função irParaFooter() no TS -->
+<button (click)="irParaFooter()">Clique aqui para ir para o footer</button>
+<br>
+
+<button (click)="incrementar()">Cliquei aqui para incrementar</button>
+<button (click)="decrementar()">Cliquei aqui para decrementar</button>
+<button (click)="zerar()">Cliquei aqui para zerar</button>
+<!--Precisa do () pois é uma função -->
+<p>{{contador()}}</p>
+
+@if(value > 10){
+    <p>Valor é maior que 10</p>
+}@else if(value == 10){
+    <p>Valor é igual a 10</p>
+}@else{
+    <p>Valor é menor que 10</p>
+}
+
+<!-- O track é uma expressão obrigatória no @for que informa ao Angular como identificar cada item da lista de forma única para otimizar a atualização da tela (DOM) -->
+@for(item of listaItens; track item){
+    <p>{{item}}</p>
+}@empty{
+    <p>Lista vazia</p>
+}
+
+<hr>
+<ul>
+    @for(tabuada of valoresTabuada10; track tabuada){
+        <li>{{tabuada}} x {{valorMultiplicacao}} : {{tabuada * valorMultiplicacao}}</li>
+    }@empty{
+        <p>Lista vazia</p>
+    }
+</ul>
+
+@if (messageHttp) {
+  <p>{{ messageHttp.name }} - {{ messageHttp.phone }}</p>
+} @else if (messageErro) {
+  <p style="color: red;">{{ messageErro }}</p>
+} @else {
+  <p>Carregando dados...</p>
+}
+<!-- Property Binding [ ]: Pega o valor da variável catURL no TS e envia para o atributo src do HTML -->
+<img [src]="catURL" alt="Imagem teste estudo">

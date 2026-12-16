@@ -1,0 +1,11 @@
+npx -p @angular/cli@18 ng new nome -> Criar versão antiga do node
+ng new nome -> Criar projeto na versão nova do node
+ng serve -> Rodar na versão recente do node
+npm start -> Versão antiga node
+ng g c componenents/home ou npx @angular/cli@18 g c components/home -> Criar components
+
+
+Estrutura do projeto:
+    src: Contem todo codigo fonte
+    app: Diretorio principal da aplicação
+    main.ts: Arquivo de entrada principal, inicializa o modulo
