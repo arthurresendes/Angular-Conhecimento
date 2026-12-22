@@ -4,6 +4,10 @@ ng serve -> Rodar na versão recente do node
 npm start -> Versão antiga node
 ng g c componenents/home ou npx @angular/cli@18 g c components/home -> Criar components
 
+-- Criação de autenticação com o CanActive para utilizar nas rotas verificando se existe token
+ng g g core/auth/auth 
+✔ Which type of guard would you like to create? CanActivate
+
 
 Estrutura do projeto:
     src: Contem todo codigo fonte
